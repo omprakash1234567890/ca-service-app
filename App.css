@@ -1,0 +1,12 @@
+/* src/App.css */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+.container {
+  @apply max-w-7xl mx-auto p-4;
+}

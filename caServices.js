@@ -1,0 +1,93 @@
+export const caServices = [
+  { id: '', name: 'Select a Service Type', requiredDocuments: [] },
+  {
+    id: 'income_tax_filing',
+    name: 'Income Tax Filing',
+    info: 'Comprehensive assistance with preparing and filing income tax returns for individuals and businesses, ensuring compliance with current tax laws.',
+    requiredDocuments: ['PAN Card Copy', 'Aadhar Card Copy', 'Bank Statements (6 months)', 'Form 16/Salary Slips', 'Investment Proofs'],
+  },
+  {
+    id: 'gst_compliance',
+    name: 'GST Compliance & Returns',
+    info: 'Support for Goods and Services Tax (GST) registration, regular return filing (GSTR-1, GSTR-3B, etc.), and compliance advisory.',
+    requiredDocuments: ['GSTIN Certificate', 'Sales Invoices', 'Purchase Invoices', 'Bank Statements'],
+  },
+  {
+    id: 'audit_assurance',
+    name: 'Audit & Assurance',
+    info: 'Independent auditing services to verify financial statements, ensuring accuracy, transparency, and adherence to accounting standards.',
+    requiredDocuments: ['Financial Statements (Balance Sheet, P&L)', 'Bank Reconciliation Statements', 'Ledger Copies', 'Fixed Asset Register'],
+  },
+  {
+    id: 'company_registration',
+    name: 'Company Registration',
+    info: 'Assistance with the entire process of registering new companies, including Pvt Ltd, LLP, One Person Company, and other legal entities.',
+    requiredDocuments: ['PAN Card of Directors/Partners', 'Aadhar Card of Directors/Partners', 'Address Proof of Registered Office', 'Utility Bill (latest)'],
+  },
+  {
+    id: 'financial_advisory',
+    name: 'Financial Advisory',
+    info: 'Strategic financial planning, investment advisory, risk management, and capital structuring services to optimize financial performance.',
+    requiredDocuments: ['Existing Investment Portfolio', 'Financial Goals Document', 'Income & Expense Statements'],
+  },
+  {
+    id: 'bookkeeping',
+    name: 'Bookkeeping & Accounting',
+    info: 'Maintenance of accurate financial records, preparation of ledgers, journals, and financial statements for businesses of all sizes.',
+    requiredDocuments: ['Sales & Purchase Bills', 'Bank Statements', 'Expense Vouchers', 'Payroll Records'],
+  },
+  {
+    id: 'tcs_tds',
+    name: 'TCS/TDS Compliance',
+    info: 'Guidance and support for Tax Collected at Source (TCS) and Tax Deducted at Source (TDS) compliance, including calculations, deductions, and return filing.',
+    requiredDocuments: ['TDS/TCS Certificates', 'Payment Records', 'Invoice Details'],
+  },
+  {
+    id: 'payroll_processing',
+    name: 'Payroll Processing',
+    info: 'End-to-end payroll management, including salary calculation, tax deductions, provident fund (PF), employee state insurance (ESI), and payslip generation.',
+    requiredDocuments: ['Employee Master Data', 'Attendance Records', 'Salary Structure Details', 'Statutory Compliance Documents (PF, ESI)'],
+  },
+  {
+    id: 'valuation_services',
+    name: 'Valuation Services',
+    info: 'Valuation of businesses, assets, and intellectual property for mergers, acquisitions, financial reporting, and regulatory compliance.',
+    requiredDocuments: ['Financial Statements (3-5 years)', 'Business Plan/Projections', 'Asset Register', 'Shareholding Pattern'],
+  },
+  {
+    id: 'due_diligence',
+    name: 'Due Diligence',
+    info: 'Thorough investigation and analysis of a business or asset before a transaction to identify potential risks and opportunities.',
+    requiredDocuments: ['Legal Documents', 'Financial Records', 'Operational Data', 'Compliance Reports'],
+  },
+  {
+    id: 'project_finance',
+    name: 'Project Finance',
+    info: 'Advisory services for funding large-scale projects, including financial modeling, risk assessment, and securing debt or equity financing.',
+    requiredDocuments: ['Project Report', 'Feasibility Study', 'Financial Model', 'Collateral Documents'],
+  },
+  {
+    id: 'forensic_audit',
+    name: 'Forensic Audit',
+    info: 'Investigation of financial discrepancies, fraud detection, and litigation support, providing expert analysis for legal proceedings.',
+    requiredDocuments: ['Transaction Records', 'Bank Statements', 'Contracts', 'Communication Records'],
+  },
+  {
+    id: 'international_taxation',
+    name: 'International Taxation',
+    info: 'Advisory on cross-border tax issues, double taxation avoidance agreements (DTAA), transfer pricing, and compliance for international businesses.',
+    requiredDocuments: ['Foreign Income Statements', 'Overseas Bank Statements', 'DTAA Documents', 'Transfer Pricing Documentation'],
+  },
+  {
+    id: 'fema_compliance',
+    name: 'FEMA Compliance',
+    info: 'Guidance on Foreign Exchange Management Act (FEMA) regulations, including foreign investments, overseas direct investments, and external commercial borrowings.',
+    requiredDocuments: ['FEMA Declarations', 'Foreign Inward/Outward Remittance Certificates', 'RBI Approvals'],
+  },
+  {
+    id: 'startup_advisory',
+    name: 'Startup Advisory',
+    info: 'Comprehensive support for startups, including business plan development, funding assistance, legal compliance, and strategic growth planning.',
+    requiredDocuments: ['Business Plan', 'Pitch Deck', 'Founders Agreement', 'Company Incorporation Documents'],
+  },
+];
